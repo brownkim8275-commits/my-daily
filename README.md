@@ -17,16 +17,11 @@
 
 브라우저가 파일에서 저장을 제한하면 프로젝트 폴더에서 PowerShell을 열고 `py -m http.server 8000`을 실행한 뒤 `http://localhost:8000`을 엽니다. 종료는 터미널에서 `Ctrl+C`입니다.
 
-## GitHub에 올리고 웹 주소 만들기
+## GitHub 저장소와 웹 배포
 
-1. GitHub에서 `my-daily` 이름의 **Private 저장소**를 새로 만듭니다. README, .gitignore, License 초기 생성은 선택하지 않습니다.
-2. 이 프로젝트 폴더의 파일과 `.github` 폴더를 새 저장소에 올립니다. GitHub 웹에서는 `Add file` → `Upload files`를 선택합니다.
-3. `Commit changes`를 누릅니다.
-4. 저장소의 `Settings` → `Pages`에서 Build and deployment의 Source를 `GitHub Actions`로 설정합니다.
-5. `Actions` 탭에서 `Publish MY DAILY to GitHub Pages` 실행이 끝날 때까지 기다립니다. 배포가 완료되면 `Settings` → `Pages`에 웹 주소가 표시됩니다.
-6. 그 주소를 스마트폰에서 열고 홈 화면에 추가하면 앱처럼 빠르게 열 수 있습니다.
+소스는 `brownkim8275-commits/my-daily` 비공개 저장소에 등록되어 있습니다. 현재 GitHub Pages 설정 화면에는 이 계정 요금제에서 비공개 저장소를 배포하려면 업그레이드하거나 저장소를 공개해야 한다고 표시됩니다.
 
-Private 저장소에서 Pages 배포 사용 가능 여부는 GitHub 계정/조직의 요금제 설정에 따라 달라질 수 있습니다. Pages를 사용할 수 없으면 저장소 설정 안내에 따라야 합니다.
+무료 Pages 배포를 원하면 저장소의 `Settings` → `General` → `Danger Zone`에서 저장소 공개 여부를 변경할 수 있습니다. 저장소를 공개하면 앱 코드와 샘플 일정은 누구나 볼 수 있습니다. 이 프로젝트에는 개인 일정 데이터가 들어 있지 않습니다. 공개를 원하지 않으면 GitHub 요금제 업그레이드 또는 다른 호스팅 서비스가 필요합니다. Pages를 사용할 수 있게 된 다음 `Settings` → `Pages`에서 Source를 `GitHub Actions`로 선택하면 main 브랜치 업데이트 때 자동 배포되며, 완료 후 `Settings` → `Pages`에 접속 주소가 표시됩니다.
 
 ## 일정 저장과 기기 간 동기화
 
